@@ -55,15 +55,6 @@ if cucina_vegana.signs_bot then
 	dofile(modpath .. "/register_signs_bot.lua")
 end
 
--- looking if farming_redo is really activ? ... \/('')\/
-if farming.mod ~= nil and farming.mod == "redo" then
-	cucina_vegana.farming_default = false
-    core.log("info", "[MOD] " .. modname .. ": farming_redo mode activated.")
-
-else
-    core.log("info", "[MOD] " .. modname .. ": default farming mode activated.")
-end
-
 -- Enable support for bonemeal mod only if it is installed
 cucina_vegana.plant_settings.bonemeal = has_bonemeal or has_maidroid
 
