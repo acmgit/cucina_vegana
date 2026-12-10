@@ -57,12 +57,12 @@ core.register_node("cucina_vegana:wild_" .. pname, {
 })
 
 if cucina_vegana.plant_settings.bonemeal then
-	local table = {
+	local bonemeal_entry = {
 		"cucina_vegana:" .. pname .. "_",
 		step,
 		"cucina_vegana:seed_" .. pname
 	}
-    table.insert(cucina_vegana.plant_settings.bonemeal_list, table)
+    table.insert(cucina_vegana.plant_settings.bonemeal_list, bonemeal_entry)
 end
 
 -- Register @ farming_nextgen

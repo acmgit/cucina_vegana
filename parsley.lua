@@ -55,12 +55,12 @@ core.register_alias("parsley:seed", "cucina_vegana:" .. pname .. "_seed")
 core.register_alias("parsley:wild_parsley", "cucina_vegana:wild_" .. pname)
 
 if cucina_vegana.plant_settings.bonemeal then
-	local table = {
+	local bonemeal_entry = {
 		"cucina_vegana:" .. pname .. "_",
 		step,
 		"cucina_vegana:seed_" .. pname
 	}
-    table.insert(cucina_vegana.plant_settings.bonemeal_list, table)
+    table.insert(cucina_vegana.plant_settings.bonemeal_list, bonemeal_entry)
 end
 
 -- Register @ farming_nextgen
