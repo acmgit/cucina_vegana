@@ -35,7 +35,7 @@ core.register_node("cucina_vegana:wild_" .. pname, {
 	tiles = {"cucina_vegana_" .. pname .. "_bottom_1.png"},
 	groups = {
 		snappy = 3, dig_immediate = 1, flammable = 2, plant = 1,
-		attached_node = 1, growing = 1, not_in_creative_inventory = 1, tree
+		attached_node = 1, growing = 1, not_in_creative_inventory = 1, tree = 1
 	},
 	sounds = default.node_sound_leaves_defaults(),
 	selection_box = {
