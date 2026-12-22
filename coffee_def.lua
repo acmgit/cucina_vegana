@@ -223,6 +223,7 @@ for step = 1, top_steps do
 	end
 end
 
+-- Register @ farming_nextgen
 if cucina_vegana.farming_ng then
-    cucina_vegana.register_farming_ng("cucina_vegana:" .. pname .. "_top_", top_steps)
+	farmingNG.register_harvest("cucina_vegana:" .. pname .. "_top_" .. top_steps)
 end
